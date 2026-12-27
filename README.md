@@ -63,3 +63,14 @@ When balls merge, mass, momentum and volume are conserved.
 - Particle-based planets that can break apart
 - Barnes-Hut for more balls
 - Saving presets
+
+##Screenshots
+
+![image alt](https://github.com/axmirt33-hash/Gravity-Simulation/blob/033524a7c1dd7d5658b8ffc989df100f6c4a8a41/screenshots/Screenshot%202026-12-27%20124920.png)
+![image alt](https://github.com/axmirt33-hash/Gravity-Simulation/blob/033524a7c1dd7d5658b8ffc989df100f6c4a8a41/screenshots/Screenshot%202026-12-27%20132352.png)
+![image alt](https://github.com/axmirt33-hash/Gravity-Simulation/blob/033524a7c1dd7d5658b8ffc989df100f6c4a8a41/screenshots/Screenshot%202026-12-27%20132454.png)
+![image alt](https://github.com/axmirt33-hash/Gravity-Simulation/blob/033524a7c1dd7d5658b8ffc989df100f6c4a8a41/screenshots/Screenshot%202026-12-27%20132515.png)
+![image alt](https://github.com/axmirt33-hash/Gravity-Simulation/blob/033524a7c1dd7d5658b8ffc989df100f6c4a8a41/screenshots/Screenshot%202026-12-27%20132751.png)
+![image alt](https://github.com/axmirt33-hash/Gravity-Simulation/blob/033524a7c1dd7d5658b8ffc989df100f6c4a8a41/screenshots/Screenshot%202026-12-27%20132834.png)
+![image alt](https://github.com/axmirt33-hash/Gravity-Simulation/blob/033524a7c1dd7d5658b8ffc989df100f6c4a8a41/screenshots/Screenshot%202026-12-27%20121235.png)
+
